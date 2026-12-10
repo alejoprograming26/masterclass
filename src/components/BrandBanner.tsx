@@ -17,44 +17,33 @@ export function BrandBanner() {
             <div>
               <Eyebrow tone="dark">De la teoría a tu plato</Eyebrow>
               <h2 className="mt-5 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">
-                Aprende a mirar tu plato{' '}
+                Aprende a mirar tu plato
+                <br />
                 <span className="text-lime-brand">y saber qué hay dentro.</span>
               </h2>
               <p className="mt-4 max-w-lg text-sm leading-relaxed text-cream-100/70 sm:text-base">
-                Cada alimento tiene una densidad distinta. En la masterclass conviertes esa información en decisiones
-                rápidas: qué comer, cuánto pesar y cómo ajustar tu día sin complicarte.
+                Cada alimento pertenece a un grupo de macronutrientes. En la masterclass conviertes esa información en
+                decisiones rápidas: qué comer, cuánto pesar y cómo ajustar tu día sin complicarte.
               </p>
 
-              <div className="mt-7 flex flex-wrap gap-3">
+              <div className="mt-7">
                 <a
                   href="#registro"
-                  className="inline-flex items-center justify-center gap-2 rounded-full bg-lime-brand px-6 py-3.5 text-sm font-extrabold text-forest-950 transition-all hover:-translate-y-0.5 hover:bg-lime-soft"
+                  className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-lime-brand px-8 py-4 text-base font-black uppercase tracking-wide text-forest-950 shadow-glow transition-all hover:-translate-y-0.5 hover:bg-lime-soft sm:w-auto sm:px-10"
                 >
-                  Reservar mi cupo
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </a>
-                <a
-                  href="#pagos"
-                  className="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-5 py-3.5 text-sm font-semibold text-cream-50 transition-all hover:bg-white/10"
-                >
-                  Ver métodos de pago
+                  QUIERO INGRESAR
+                  <ArrowRight className="h-5 w-5" aria-hidden="true" />
                 </a>
               </div>
 
-              <dl className="mt-8 grid grid-cols-3 gap-3 border-t border-white/10 pt-6">
-                {[
-                  { value: '5', label: 'partes' },
-                  { value: '3', label: 'metas' },
-                  { value: '100%', label: 'práctico' }
-                ].map((stat) => (
-                  <div key={stat.label}>
-                    <dt className="sr-only">{stat.label}</dt>
-                    <dd className="text-2xl font-extrabold text-lime-brand sm:text-3xl">{stat.value}</dd>
-                    <dd className="mt-0.5 text-[10px] font-bold uppercase tracking-[0.16em] text-cream-100/60">
-                      {stat.label}
-                    </dd>
-                  </div>
-                ))}
+              <dl className="mt-8 border-t border-white/10 pt-6">
+                <div>
+                  <dt className="sr-only">práctico</dt>
+                  <dd className="text-2xl font-extrabold text-lime-brand sm:text-3xl">100%</dd>
+                  <dd className="mt-0.5 text-[10px] font-bold uppercase tracking-[0.16em] text-cream-100/60">
+                    práctico
+                  </dd>
+                </div>
               </dl>
             </div>
 
@@ -72,7 +61,7 @@ export function BrandBanner() {
                   width={900}
                   height={900}
                   loading="lazy"
-                  className="h-full w-full object-cover"
+                  className="h-full w-full scale-[1.14] object-cover object-center"
                 />
                 <div
                   className="absolute inset-0 bg-gradient-to-t from-forest-950/35 via-transparent to-transparent"

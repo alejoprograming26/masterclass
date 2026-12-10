@@ -43,7 +43,7 @@ export function Hero() {
             <Eyebrow tone="dark">Masterclass en vivo · 18 de enero</Eyebrow>
 
             <h1 className="mt-6 text-balance text-[2.6rem] font-extrabold leading-[1.04] tracking-tight sm:text-6xl lg:text-[4.15rem]">
-              Nutrición precisa.
+              Masterclass:
               <br />
               <span className="text-lime-brand">Gobierna tus macros.</span>
             </h1>

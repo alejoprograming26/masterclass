@@ -9,7 +9,7 @@ import { Eyebrow } from './ui/Eyebrow';
 const INCLUDES = [
   'Sesión en vivo con preguntas y respuestas',
   'Guía paso a paso de cálculo de macros',
-  'Plantilla para configurar MyFitnessPal',
+  'Explicación de uso de la App',
   'Grabación de la clase para repasar'
 ];
 
@@ -70,11 +70,12 @@ export function RegistrationForm() {
 
             <div className="relative">
               <Eyebrow tone="dark">Inscripción oficial</Eyebrow>
-              <h2 className="mt-5 text-3xl font-extrabold leading-tight tracking-tight sm:text-4xl">
+              <h2 className="mt-5 text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl">
                 Asegura tu cupo
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-cream-100/65">
-                Sesión en vivo confirmada para el lunes 18 de enero de 2027. Cupos con interacción en directo.
+                Sesión en vivo confirmada para el lunes 18 de enero de 2027.{' '}
+                <strong className="font-extrabold text-lime-brand">¡CUPOS LIMITADOS!</strong>
               </p>
 
               <div className="mt-6 flex items-center gap-3 rounded-2xl border border-white/10 bg-white/5 p-4">
@@ -157,11 +158,16 @@ export function RegistrationForm() {
               <>
                 <div className="mb-6">
                   <Eyebrow>Registro</Eyebrow>
-                  <h3 className="mt-4 text-2xl font-extrabold tracking-tight text-forest-950">
-                    Tus datos de inscripción
+                  <h3 className="mt-4 text-2xl font-extrabold leading-tight tracking-tight text-forest-950 sm:text-3xl">
+                    Inscríbete aquí
                   </h3>
-                  <p className="mt-1.5 text-xs leading-relaxed text-muted">
-                    Completa el formulario y te redirigiremos a WhatsApp para confirmar tu cupo directamente.
+                  <p className="mt-2.5 text-sm leading-relaxed text-muted">
+                    Completa tus datos y realiza el pago en las cuentas disponibles. Al finalizar, presiona el botón{' '}
+                    <strong className="font-extrabold text-forest-950">ENVIAR MI COMPROBANTE DE PAGO</strong> para
+                    verificar tu transferencia y darte acceso al grupo.
+                  </p>
+                  <p className="mt-2 text-sm font-black uppercase tracking-wide text-forest-800">
+                    ¡A GOBERNAR TUS MACROS!
                   </p>
                 </div>
 
@@ -285,21 +291,21 @@ export function RegistrationForm() {
 
                   <button
                     type="submit"
-                    className="mt-2 flex w-full items-center justify-center gap-2 rounded-full bg-emerald-500 px-6 py-4 text-sm font-extrabold text-white shadow-glow transition-all hover:-translate-y-0.5 hover:bg-emerald-600"
+                    className="mt-2 flex w-full items-center justify-center gap-2 rounded-full bg-emerald-500 px-6 py-4 text-sm font-extrabold uppercase tracking-wide text-white shadow-glow transition-all hover:-translate-y-0.5 hover:bg-emerald-600"
                   >
                     <MessageCircle className="h-5 w-5" aria-hidden="true" />
-                    Enviar inscripción por WhatsApp
+                    ENVIAR MI COMPROBANTE DE PAGO
                   </button>
 
-                  <div className="flex items-center justify-center gap-2 pt-1 text-center text-xs font-semibold text-forest-800">
-                    <span>O si tienes dudas previas:</span>
+                  <div className="flex flex-wrap items-center justify-center gap-1.5 pt-1 text-center text-xs font-bold text-forest-800">
+                    <span>¿TIENES ALGUNA DUDA? TE RESPONDEMOS ➔</span>
                     <a
                       href="https://wa.me/584121570679?text=%C2%A1Hola!%20Tengo%20una%20consulta%20sobre%20la%20Masterclass%20Gobierna%20tus%20macros."
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 text-emerald-600 underline hover:text-emerald-700"
                     >
-                      Escribir al +58 412-1570679
+                      PREGUNTA AQUÍ (0412-1570679)
                     </a>
                   </div>
                 </form>

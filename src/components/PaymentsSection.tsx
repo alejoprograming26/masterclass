@@ -93,9 +93,11 @@ export function PaymentsSection() {
   return (
     <section id="pagos" className="scroll-mt-24 border-y border-cream-200 bg-cream-100 py-16 sm:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="max-w-2xl">
-          <Eyebrow>Inversión del cupo</Eyebrow>
-          <h2 className="mt-4 text-3xl font-extrabold tracking-tight text-forest-950 sm:text-4xl">
+        <div className="mx-auto max-w-4xl text-center">
+          <div className="flex justify-center">
+            <Eyebrow>Inversión del cupo</Eyebrow>
+          </div>
+          <h2 className="mt-4 text-3xl font-extrabold uppercase tracking-tight text-forest-950 sm:whitespace-nowrap sm:text-4xl lg:text-[2.75rem]">
             Métodos de pago disponibles
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-muted sm:text-base">
