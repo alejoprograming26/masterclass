@@ -91,54 +91,66 @@ export interface NutritionCategory {
 
 export const PAYMENT_METHODS: PaymentMethod[] = [
   {
-    id: 'binance',
-    name: 'Binance Pay / USDT',
-    badge: 'Cripto Instantáneo',
-    tagline: 'Sin comisiones bancarias ni esperas',
-    description: 'Transferencia directa sin intermediarios mediante Binance Pay o red USDT (TRC20 / BEP20).',
+    id: 'okx',
+    name: 'OKX',
+    badge: 'Cuenta Internacional',
+    tagline: 'Transferencia directa por correo o UID',
+    description: 'Envío directo desde tu cuenta OKX usando correo electrónico o UID.',
     fields: [
-      { label: 'Binance ID / Correo', value: '[TU_BINANCE_ID]' },
-      { label: 'Binance Pay ID', value: '[TU_PAY_ID]' },
-      { label: 'Red USDT sugerida', value: 'USDT (Red TRC20 o BSC BEP20)' }
+      { label: 'Correo OKX', value: 'jose_silva2001@hotmail.com' },
+      { label: 'UID', value: '885256828492674811' }
     ],
     instructions: 'Envía el importe equivalente y conserva tu TxID o captura de pago para adjuntarla en tu formulario.'
   },
   {
-    id: 'zelle',
-    name: 'Zelle',
-    badge: 'Cuentas en USD',
-    tagline: 'Acreditación al instante en EE.UU.',
-    description: 'Transferencia bancaria directa en dólares desde tu aplicación bancaria de confianza.',
+    id: 'binance',
+    name: 'Binance Pay / USDT',
+    badge: 'Cuenta Internacional',
+    tagline: 'Sin comisiones bancarias ni esperas',
+    description: 'Transferencia directa sin intermediarios mediante Binance Pay.',
     fields: [
-      { label: 'Correo Zelle', value: '[TU_CORREO_ZELLE]' },
-      { label: 'Titular de la cuenta', value: '[NOMBRE_TITULAR_ZELLE]' },
-      { label: 'Nota / Memo requerida', value: 'Tu Nombre + Gobierna tus macros' }
+      { label: 'Correo Binance', value: 'Jose_silva2001@hotmail.com' },
+      { label: 'Binance ID', value: '531871979' }
     ],
-    instructions: 'Recuerda incluir tu nombre en la nota de Zelle para validar tu cupo automáticamente.'
+    instructions: 'Envía el importe equivalente y conserva tu TxID o captura de pago para adjuntarla en tu formulario.'
+  },
+  {
+    id: 'airtm',
+    name: 'Airtm',
+    badge: 'Cuenta Internacional',
+    tagline: 'Envío rápido entre cuentas Airtm',
+    description: 'Transferencia directa en dólares desde tu cuenta Airtm.',
+    fields: [{ label: 'Correo Airtm', value: 'ricardocasanovasj@gmail.com' }],
+    instructions: 'Adjunta el correo o comprobante de la transacción al llenar el registro.'
   },
   {
     id: 'paypal',
     name: 'PayPal',
-    badge: 'Internacional & Tarjetas',
+    badge: 'Cuenta Internacional',
     tagline: 'Paga con tarjeta o saldo PayPal',
     description: 'Envío internacional seguro con protección y soporte desde cualquier país.',
-    fields: [
-      { label: 'Correo PayPal / Enlace', value: '[TU_CORREO_PAYPAL]' },
-      { label: 'Titular', value: '[NOMBRE_TITULAR_PAYPAL]' },
-      { label: 'Modalidad recomendada', value: 'Envío entre amigos o cubrir comisión comercial' }
-    ],
+    fields: [{ label: 'Correo PayPal', value: 'ricardocasanovasj@gmail.com' }],
     instructions: 'Adjunta el correo desde el cual realizaste la transacción al llenar el registro.'
+  },
+  {
+    id: 'zinli',
+    name: 'Zinli',
+    badge: 'Cuenta Internacional',
+    tagline: 'Transferencia inmediata en USD',
+    description: 'Envío directo en dólares desde tu billetera Zinli.',
+    fields: [{ label: 'Correo Zinli', value: 'Jose_silva2001@hotmail.com' }],
+    instructions: 'Conserva la captura de tu transferencia en Zinli para adjuntarla al completar tu registro.'
   },
   {
     id: 'transferencia',
     name: 'Pago Móvil',
-    badge: 'Moneda Local',
+    badge: 'Cuenta Nacional 🇻🇪',
     tagline: 'Acreditación inmediata en Bs.',
-    description: 'Para quienes prefieren operar en moneda nacional mediante Pago Móvil.',
+    description: 'Para quienes operan en moneda nacional mediante Pago Móvil.',
     fields: [
-      { label: 'Banco receptor', value: '[NOMBRE_DEL_BANCO]' },
-      { label: 'Cédula / Documento', value: '[TITULAR_Y_DOCUMENTO]' },
-      { label: 'Teléfono Pago Móvil', value: '[NUMERO_CUENTA_O_TELEFONO]' }
+      { label: 'Banco receptor', value: 'Banesco' },
+      { label: 'Teléfono Pago Móvil', value: '04121570679' },
+      { label: 'Cédula', value: '27642453' }
     ],
     instructions: 'Una vez realizado el Pago Móvil, ingresa el número de referencia en el registro para validarlo.'
   }

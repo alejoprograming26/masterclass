@@ -70,8 +70,8 @@ export function RegistrationForm() {
 
             <div className="relative">
               <Eyebrow tone="dark">Inscripción oficial</Eyebrow>
-              <h2 className="mt-5 text-2xl font-extrabold leading-tight tracking-tight sm:text-3xl">
-                Asegura tu cupo
+              <h2 className="mt-5 text-center text-3xl font-extrabold uppercase leading-tight tracking-tight sm:text-4xl">
+                ASEGURA TU CUPO
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-cream-100/65">
                 Sesión en vivo confirmada para el lunes 18 de enero de 2027.{' '}
@@ -158,8 +158,8 @@ export function RegistrationForm() {
               <>
                 <div className="mb-6">
                   <Eyebrow>Registro</Eyebrow>
-                  <h3 className="mt-4 text-2xl font-extrabold leading-tight tracking-tight text-forest-950 sm:text-3xl">
-                    Inscríbete aquí
+                  <h3 className="mt-4 text-3xl font-extrabold uppercase leading-tight tracking-tight text-forest-950 sm:text-4xl">
+                    INSCRÍBETE AQUÍ
                   </h3>
                   <p className="mt-2.5 text-sm leading-relaxed text-muted">
                     Completa tus datos y realiza el pago en las cuentas disponibles. Al finalizar, presiona el botón{' '}
@@ -243,10 +243,12 @@ export function RegistrationForm() {
                         onChange={(e) => setFormData({ ...formData, paymentMethod: e.target.value })}
                         className={`${inputClass} bg-white`}
                       >
+                        <option value="OKX">OKX</option>
                         <option value="Binance Pay / USDT">Binance Pay / USDT</option>
-                        <option value="Zelle">Zelle</option>
+                        <option value="Airtm">Airtm</option>
                         <option value="PayPal">PayPal</option>
-                        <option value="Pago Móvil">Pago Móvil</option>
+                        <option value="Zinli">Zinli</option>
+                        <option value="Pago Móvil">Pago Móvil (Banesco)</option>
                         <option value="Otro">Otro medio</option>
                       </select>
                     </div>

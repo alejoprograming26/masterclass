@@ -13,9 +13,11 @@ import { Eyebrow } from './ui/Eyebrow';
 import { PAYMENT_METHODS } from '../data/masterclass';
 
 const PAYMENT_ICONS: Record<string, React.ElementType> = {
+  okx: Bitcoin,
   binance: Bitcoin,
-  zelle: Landmark,
+  airtm: Landmark,
   paypal: CreditCard,
+  zinli: Wallet,
   transferencia: Wallet
 };
 
@@ -32,6 +34,17 @@ interface PaymentTheme {
 }
 
 const PAYMENT_THEMES: Record<string, PaymentTheme> = {
+  okx: {
+    border: 'border-slate-300/80 hover:border-slate-400',
+    badge: 'border-slate-300 bg-slate-50 text-slate-800',
+    iconBg: 'bg-slate-900 text-white shadow-sm',
+    iconText: 'text-slate-800',
+    fieldsBg: 'bg-slate-50/60 border-slate-200/70',
+    fieldBorder: 'border-slate-200/80',
+    fieldCardBg: 'bg-white',
+    copyBtn: 'bg-slate-100/80 text-slate-900 hover:bg-slate-900 hover:text-white',
+    hoverGlow: 'hover:shadow-[0_20px_45px_-20px_rgba(15,23,42,0.28)]'
+  },
   binance: {
     border: 'border-amber-300/80 hover:border-amber-400',
     badge: 'border-amber-300 bg-amber-50 text-amber-800',
@@ -43,16 +56,16 @@ const PAYMENT_THEMES: Record<string, PaymentTheme> = {
     copyBtn: 'bg-amber-100/80 text-amber-900 hover:bg-amber-500 hover:text-white',
     hoverGlow: 'hover:shadow-[0_20px_45px_-20px_rgba(245,158,11,0.35)]'
   },
-  zelle: {
-    border: 'border-purple-300/80 hover:border-purple-400',
-    badge: 'border-purple-300 bg-purple-50 text-purple-800',
-    iconBg: 'bg-purple-600 text-white shadow-sm',
-    iconText: 'text-purple-600',
-    fieldsBg: 'bg-purple-50/60 border-purple-200/70',
-    fieldBorder: 'border-purple-200/80',
+  airtm: {
+    border: 'border-blue-300/80 hover:border-blue-400',
+    badge: 'border-blue-300 bg-blue-50 text-blue-800',
+    iconBg: 'bg-blue-600 text-white shadow-sm',
+    iconText: 'text-blue-600',
+    fieldsBg: 'bg-blue-50/60 border-blue-200/70',
+    fieldBorder: 'border-blue-200/80',
     fieldCardBg: 'bg-white',
-    copyBtn: 'bg-purple-100/80 text-purple-900 hover:bg-purple-600 hover:text-white',
-    hoverGlow: 'hover:shadow-[0_20px_45px_-20px_rgba(147,51,234,0.35)]'
+    copyBtn: 'bg-blue-100/80 text-blue-900 hover:bg-blue-600 hover:text-white',
+    hoverGlow: 'hover:shadow-[0_20px_45px_-20px_rgba(37,99,235,0.35)]'
   },
   paypal: {
     border: 'border-sky-300/80 hover:border-sky-400',
@@ -64,6 +77,17 @@ const PAYMENT_THEMES: Record<string, PaymentTheme> = {
     fieldCardBg: 'bg-white',
     copyBtn: 'bg-sky-100/80 text-sky-900 hover:bg-sky-600 hover:text-white',
     hoverGlow: 'hover:shadow-[0_20px_45px_-20px_rgba(2,132,199,0.35)]'
+  },
+  zinli: {
+    border: 'border-purple-300/80 hover:border-purple-400',
+    badge: 'border-purple-300 bg-purple-50 text-purple-800',
+    iconBg: 'bg-purple-600 text-white shadow-sm',
+    iconText: 'text-purple-600',
+    fieldsBg: 'bg-purple-50/60 border-purple-200/70',
+    fieldBorder: 'border-purple-200/80',
+    fieldCardBg: 'bg-white',
+    copyBtn: 'bg-purple-100/80 text-purple-900 hover:bg-purple-600 hover:text-white',
+    hoverGlow: 'hover:shadow-[0_20px_45px_-20px_rgba(147,51,234,0.35)]'
   },
   transferencia: {
     border: 'border-emerald-300/80 hover:border-emerald-400',

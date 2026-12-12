@@ -35,16 +35,6 @@ export function BrandBanner() {
                   <ArrowRight className="h-5 w-5" aria-hidden="true" />
                 </a>
               </div>
-
-              <dl className="mt-8 border-t border-white/10 pt-6">
-                <div>
-                  <dt className="sr-only">práctico</dt>
-                  <dd className="text-2xl font-extrabold text-lime-brand sm:text-3xl">100%</dd>
-                  <dd className="mt-0.5 text-[10px] font-bold uppercase tracking-[0.16em] text-cream-100/60">
-                    práctico
-                  </dd>
-                </div>
-              </dl>
             </div>
 
             {/* Real plate photo */}
