@@ -104,7 +104,7 @@ export const PAYMENT_METHODS: PaymentMethod[] = [
   },
   {
     id: 'binance',
-    name: 'Binance Pay / USDT',
+    name: 'Binance Pay',
     badge: 'Cuenta Internacional',
     tagline: 'Sin comisiones bancarias ni esperas',
     description: 'Transferencia directa sin intermediarios mediante Binance Pay.',

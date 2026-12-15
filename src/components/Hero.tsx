@@ -52,6 +52,21 @@ export function Hero() {
               Aprende a preparar tu plato para aumentar o perder peso
             </p>
 
+            <div className="mt-6 inline-flex items-center gap-4 rounded-2xl border border-lime-brand/40 bg-lime-brand/15 px-5 py-3 shadow-[0_0_30px_-8px_rgba(163,230,53,0.45)]">
+              <div>
+                <p className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-cream-100/80">
+                  Inversión única
+                </p>
+                <p className="text-xs font-medium text-cream-100/60">
+                  Acceso completo + 1 mes de comunidad
+                </p>
+              </div>
+              <span className="h-9 w-px bg-lime-brand/30" aria-hidden="true" />
+              <span className="text-3xl font-black tracking-tight text-lime-brand sm:text-4xl">
+                $10
+              </span>
+            </div>
+
             {/* Social proof */}
             <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
               <div className="flex -space-x-2.5">

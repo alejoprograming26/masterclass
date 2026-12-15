@@ -173,8 +173,8 @@ export function PaymentsSection() {
                     </div>
                   </div>
 
-                  <div className="flex items-center gap-2 pl-2">
-                    <span className="hidden text-xs font-bold text-forest-700 sm:inline">
+                  <div className="flex shrink-0 items-center gap-2 pl-2">
+                    <span className="hidden whitespace-nowrap text-xs font-bold text-forest-700 sm:inline">
                       {isOpen ? 'Ocultar' : 'Ver datos'}
                     </span>
                     <span className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-cream-100 transition-transform duration-200 ${isOpen ? 'rotate-180 bg-forest-900 text-white' : 'text-forest-700'}`}>

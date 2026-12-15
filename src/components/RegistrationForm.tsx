@@ -10,7 +10,8 @@ const INCLUDES = [
   'Sesión en vivo con preguntas y respuestas',
   'Guía paso a paso de cálculo de macros',
   'Explicación de uso de la App',
-  'Grabación de la clase para repasar'
+  'Grabación de la clase para repasar',
+  '1 mes de grupo de WhatsApp y comunidad'
 ];
 
 export function RegistrationForm() {
@@ -165,9 +166,6 @@ export function RegistrationForm() {
                     Completa tus datos y realiza el pago en las cuentas disponibles. Al finalizar, presiona el botón{' '}
                     <strong className="font-extrabold text-forest-950">ENVIAR MI COMPROBANTE DE PAGO</strong> para
                     verificar tu transferencia y darte acceso al grupo.
-                  </p>
-                  <p className="mt-2 text-sm font-black uppercase tracking-wide text-forest-800">
-                    ¡A GOBERNAR TUS MACROS!
                   </p>
                 </div>
 
