@@ -58,12 +58,12 @@ export function Hero() {
                   Inversión única
                 </p>
                 <p className="text-xs font-medium text-cream-100/60">
-                  Acceso completo + 1 mes de comunidad
+                  Acceso a comunidad de WhatsApp
                 </p>
               </div>
               <span className="h-9 w-px bg-lime-brand/30" aria-hidden="true" />
               <span className="text-3xl font-black tracking-tight text-lime-brand sm:text-4xl">
-                $10
+                $9.99
               </span>
             </div>
 

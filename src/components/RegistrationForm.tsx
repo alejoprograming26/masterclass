@@ -10,8 +10,7 @@ const INCLUDES = [
   'Sesión en vivo con preguntas y respuestas',
   'Guía paso a paso de cálculo de macros',
   'Explicación de uso de la App',
-  'Grabación de la clase para repasar',
-  '1 mes de grupo de WhatsApp y comunidad'
+  'Grabación de la clase para repasar'
 ];
 
 export function RegistrationForm() {
@@ -103,6 +102,20 @@ export function RegistrationForm() {
                     </li>
                   ))}
                 </ul>
+
+                <div className="mt-6 flex items-center justify-between rounded-2xl border border-lime-brand/40 bg-lime-brand/15 px-4 py-3.5 shadow-[0_0_25px_-8px_rgba(163,230,53,0.4)]">
+                  <div>
+                    <p className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-lime-brand">
+                      Inversión única
+                    </p>
+                    <p className="text-xs font-medium text-cream-100/75">
+                      Acceso a comunidad de WhatsApp
+                    </p>
+                  </div>
+                  <span className="text-2xl font-black tracking-tight text-lime-brand sm:text-3xl">
+                    $9.99
+                  </span>
+                </div>
               </div>
             </div>
           </div>
